@@ -58,6 +58,9 @@ sed -i "\|'icon' =>| s|change-your-logo-icon.svg|change-your-logo-icon-tkl.png|"
 # enable VisualEditor by default
 cat >> $WEBROOT/LocalSettings.php <<'EOF'
 
+// Allow users with MediaWiki upload permission to add files to the wiki.
+$wgEnableUploads = true;
+
 // Enable VisualEditor by default in TurnKey
 wfLoadExtension( 'VisualEditor' );
 

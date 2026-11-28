@@ -1,3 +1,12 @@
+turnkey-mediawiki-19.1 (1) turnkey; urgency=medium
+
+  * Enable file uploads for users with MediaWiki upload permission.
+  * Ask for the address visitors use to open the wiki and retain it when
+    reconfiguring the server. Let administrators change the address separately
+    from resetting an account password, including a renamed administrator.
+
+ -- Liraz Siri <liraz@liraz.org>  Sat, 28 Nov 2026 02:45:34 +0000
+
 turnkey-mediawiki-19.0.3 (1) turnkey; urgency=medium
 
   * Highlights:
